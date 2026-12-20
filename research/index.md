@@ -137,7 +137,7 @@ Table 1: Comparison of annotation paradigms in the controlled study. Time is rep
     <!-- - [Panda-CVL-test](https://huggingface.co/datasets/diyer22/Panda-CVL-test)
     - [Panda-CVL-train](https://huggingface.co/datasets/diyer22/Panda-CVL-train) -->
 - [Panda-MultiRef-21](https://github.com/on-panda/Panda-MultiRef-21): A Small Dataset for Studying the Distribution of Token-Level Corrections
-    - [**Browse dataset & try annotation online**](http://121.36.40.207:5190/on-panda-annotate/)
+    - [**Browse dataset & try annotation online**](http://81.70.248.81:5190/on-panda-annotate/)
 - [Efficient Agent Trajectory Annotation with onPanda](https://on-panda.github.io/agent-trajectory-annotation/) - Blog
   - Dynamically connect to agent environments and annotate multi-turn SFT and preference data with `tool_calls` and `reasoning` online
 

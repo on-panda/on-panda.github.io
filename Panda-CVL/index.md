@@ -138,7 +138,7 @@ A3: No -- Panda-CVL is introduced in the [onPanda paper](https://on-panda.github
 - [`panda.json` example](https://github.com/on-panda/on-panda-example-data/tree/main/panda_json)
 - [Live demo](https://onpanda.diyer22.com/): To load `panda.json`
 - [Panda-MultiRef-21](https://github.com/on-panda/Panda-MultiRef-21): A Small Dataset for Studying the Distribution of Token-Level Corrections
-    - [Browse dataset & try online annotation](http://121.36.40.207:5190/on-panda-annotate/)
+    - [Browse dataset & try online annotation](http://81.70.248.81:5190/on-panda-annotate/)
 - [Efficient Agent Trajectory Annotation with onPanda](https://on-panda.github.io/agent-trajectory-annotation/) - Blog
 
 
